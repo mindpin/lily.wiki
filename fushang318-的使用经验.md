@@ -1,0 +1,1 @@
+首先看 ben7th 写的使用说明 http://www.mindpin.com/lily/
